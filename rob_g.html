@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Bespoke Wellness Space | Barrel Sauna UK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ground:#16261C; --forest-deep:#1F3D28; --forest:#2B5336; --mid:#417C51;
+    --sage:#50795F; --sage-pale:#8fae86; --honey:#C08B41; --honey-l:#D6A868;
+    --pistachio:#c5d8a4; --pistachio-l:#d8e5bf;
+    --body-dark:#dfe9df; --veil-body:#e9eee4;
+    --ink:#3A4240; --ink-l:#5C6663;
+    --hairline:rgba(65,124,81,0.30); --rule-soft:rgba(65,124,81,0.12);
+    --shadow:0 10px 30px rgba(22,38,28,0.12);
+    --face:'Raleway', Arial, Helvetica, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#ffffff;}
+  body{font-family:var(--face);color:var(--ink);font-weight:400;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px;}
+  img{max-width:100%;display:block;}
+  section{padding:70px 0;}
+
+  .kicker{font-size:12px;font-weight:700;letter-spacing:0.32em;text-transform:uppercase;color:var(--honey);margin-bottom:14px;}
+  h2{font-size:38px;font-weight:700;line-height:1.1;letter-spacing:-0.5px;color:var(--ink);margin-bottom:14px;}
+  h2 span{color:var(--honey);}
+  p.lede{font-size:18px;color:var(--ink-l);max-width:640px;margin-bottom:26px;}
+
+  .hero-full{width:100%;}
+  .hero-block{position:relative;border-radius:0;overflow:hidden;margin-top:0;
+    background:linear-gradient(165deg, var(--forest-deep) 0%, var(--ground) 100%);
+    min-height:auto;display:flex;align-items:center;padding:96px 0 80px;}
+  .hero-block .inner{max-width:980px;margin:0 auto;padding:0 24px;width:100%;}
+  .hero-block .dash{width:44px;height:3px;background:var(--honey);margin-bottom:16px;}
+  .hero-block .kicker{color:var(--honey);text-shadow:none;}
+  .hero-block h1{color:#ffffff;font-size:54px;font-weight:700;line-height:1.04;letter-spacing:-1px;margin-bottom:14px;max-width:700px;}
+  .hero-block h1 span{color:var(--honey);}
+  .hero-block p{color:#ffffff;font-size:18px;max-width:620px;margin-bottom:0;}
+  .pill-row{text-align:center;margin-top:28px;}
+  .pill-row .pill{box-shadow:0 8px 26px rgba(22,38,28,0.22);}
+  .pill{display:inline-block;background:var(--honey);color:#ffffff;font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px 38px;border-radius:30px;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,0.35);}
+
+  .tint{background:#eef4ef;}
+
+  .card-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px;}
+  .fcard{display:flex;align-items:center;gap:18px;background:#ffffff;border-radius:18px;padding:22px 24px;box-shadow:var(--shadow);}
+  .fcard .disc{flex:0 0 54px;height:54px;border-radius:27px;background:var(--forest);font-size:24px;display:flex;align-items:center;justify-content:center;}
+  .fcard .t{font-size:17px;font-weight:700;color:var(--ink);}
+  .fcard .s{font-size:14px;color:var(--ink-l);}
+  .fcard.feature{grid-column:1 / -1;padding:32px 34px;gap:24px;border-top:4px solid var(--honey);}
+  .fcard.feature .disc{flex:0 0 74px;height:74px;border-radius:37px;font-size:33px;}
+  .fcard.feature .t{font-size:23px;line-height:1.25;}
+  .fcard.feature .s{font-size:16px;}
+
+  .build-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:20px;}
+  .build-card{background:#ffffff;border-radius:18px;padding:26px 24px;box-shadow:var(--shadow);border-top:4px solid var(--honey);}
+  .build-card .bt{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--honey);margin-bottom:12px;}
+  .build-card ul{list-style:none;}
+  .build-card li{font-size:14px;color:var(--ink-l);padding:7px 0;border-bottom:1px solid var(--rule-soft);line-height:1.45;}
+  .build-card li:last-child{border-bottom:none;}
+  .build-card .tot{margin-top:14px;background:#dbe7dd;border-radius:12px;padding:12px 16px;}
+  .build-card .tot .tl{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--forest-deep);}
+  .build-card .tot .tv{font-size:18px;font-weight:700;color:var(--forest-deep);line-height:1.3;}
+
+  .draw-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px;}
+  .draw-card{background:#ffffff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+  .draw-card img{width:100%;height:auto;display:block;background:#ffffff;}
+  .draw-card .cap{background:var(--forest-deep);border-top:3px solid var(--honey);color:#ffffff;padding:13px 18px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+  .draw-card.wide{grid-column:1 / -1;}
+
+  .studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px;}
+  .studio-card{background:#ffffff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;}
+  .studio-card .ph{height:290px;display:flex;align-items:center;justify-content:center;background:#ffffff;padding:16px;}
+  .studio-card .ph img{max-height:100%;width:auto;max-width:100%;object-fit:contain;}
+  .studio-card .body{padding:20px 22px 24px;border-top:1px solid var(--rule-soft);flex:1 1 auto;}
+  .studio-card .st{font-size:17px;font-weight:700;color:var(--ink);line-height:1.3;}
+  .studio-card .ss{font-size:14px;color:var(--ink-l);margin-top:6px;}
+  .studio-card .cap{background:var(--forest-deep);border-top:3px solid var(--honey);color:#ffffff;padding:11px 18px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+
+  .forest-box{background:var(--forest);border-radius:22px;padding:40px 44px;color:var(--body-dark);box-shadow:var(--shadow);}
+  .forest-box .plab{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sage-pale);margin-bottom:8px;}
+  .forest-box .big{font-size:42px;font-weight:700;color:var(--honey-l);line-height:1.05;}
+  .forest-box .psub{color:var(--body-dark);font-size:16px;margin-top:12px;max-width:640px;}
+  .size-box{display:grid;grid-template-columns:1fr;gap:34px;margin-bottom:0;}
+  .size-box .sb-cell .plab{color:var(--honey-l);}
+  .size-box .sb-cell .big{font-size:30px;color:#ffffff;}
+  .size-box .sb-cell .psub{font-size:15px;}
+
+  .note-line{max-width:680px;color:var(--ink-l);font-size:15px;margin-top:24px;}
+
+  .est-grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:12px;max-width:720px;}
+  .est-panel{background:var(--forest);border-radius:22px;padding:34px 32px;box-shadow:var(--shadow);}
+  .est-panel .plab{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--honey-l);margin-bottom:8px;}
+  .est-panel .ptitle{color:#ffffff;font-size:22px;font-weight:700;line-height:1.25;margin-bottom:10px;}
+  .est-panel .big{font-size:38px;font-weight:700;color:var(--honey-l);line-height:1.05;}
+  .est-line{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(143,174,134,0.26);}
+  .est-line .el-t{color:var(--body-dark);font-size:15px;}
+  .est-line .el-p{color:#ffffff;font-size:18px;font-weight:700;white-space:nowrap;}
+  .est-total{margin-top:20px;}
+  .est-footnote{color:var(--sage-pale);font-size:14px;margin-top:14px;}
+  .ref-box{background:var(--forest-deep);border-radius:18px;padding:22px 30px;margin-top:20px;}
+  .ref-box .ref-lab{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sage-pale);}
+  .ref-box .ref{font-size:16px;color:var(--body-dark);margin-top:4px;}
+  .dep-card{background:#ffffff;border-radius:18px;border-top:4px solid var(--honey);box-shadow:var(--shadow);padding:24px 30px;margin-top:20px;font-size:15px;color:var(--ink-l);display:flex;align-items:center;gap:18px;}
+  .dep-card .disc{flex:0 0 54px;height:54px;border-radius:27px;background:var(--forest);font-size:24px;display:flex;align-items:center;justify-content:center;}
+  .dep-card .t{font-weight:700;color:var(--ink);font-size:16px;}
+
+  .journey{background:var(--forest);border-radius:22px;padding:34px 20px 38px;text-align:center;box-shadow:var(--shadow);margin-top:26px;}
+  .journey .st{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--honey-l);margin-bottom:22px;}
+  .journey .row{display:flex;justify-content:space-around;max-width:640px;margin:0 auto;}
+  .journey .cell{width:25%;}
+  .journey .disc{width:52px;height:52px;border-radius:26px;background:#3F6A4C;margin:0 auto;font-size:22px;display:flex;align-items:center;justify-content:center;}
+  .journey .cell.on .disc{width:62px;height:62px;border-radius:31px;background:var(--honey);font-size:26px;}
+  .journey .cl{margin-top:10px;font-size:11px;font-weight:400;letter-spacing:1px;text-transform:uppercase;color:var(--sage-pale);}
+  .journey .cell.on .cl{color:#ffffff;font-weight:700;}
+
+  .step-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px;}
+
+  .footer-box{background:var(--ground);border-radius:22px 22px 0 0;padding:52px 24px 44px;text-align:center;margin-top:70px;}
+  .footer-box img{width:150px;margin:0 auto 18px;}
+  .footer-box .signoff{color:#ffffff;font-size:18px;font-weight:700;margin-bottom:6px;}
+  .footer-box .dom{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-pale);}
+
+  @media(max-width:760px){
+    .hero-block h1{font-size:34px;}
+    h2{font-size:30px;}
+    .card-grid,.step-grid,.est-grid,.size-box,.draw-grid,.build-grid,.studio-grid{grid-template-columns:1fr;}
+    .draw-card.wide{grid-column:auto;}
+    .fcard.feature{padding:26px 24px;}
+    .fcard.feature .t{font-size:20px;}
+    .hero-block{padding:72px 0 60px;}
+    .hero-block .inner{padding:0 26px;}
+    .forest-box{padding:32px 26px;}
+    .est-panel{padding:28px 24px;}
+    .est-panel .big{font-size:32px;}
+    .journey .row{max-width:100%;}
+    .studio-card .ph{height:240px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero-full">
+  <div class="hero-block">
+    <div class="inner">
+      <div class="dash"></div>
+      <div class="kicker">Prepared for Rob G</div>
+      <h1>Your <span>bespoke</span> wellness space</h1>
+      <p>A sauna with a separate changing room, the entrance on the left as you look at the glass front, a log fired heater and solar lighting.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Your design</div>
+    <h2>The sauna with a <span>changing room</span></h2>
+    <p class="lede">The changing room and entrance sit on the left as you look at the glass front. The overall footprint is 3.4m by 2.3m, or 3434mm by 2340mm. Overall height is to be confirmed at the design stage.</p>
+    <div class="draw-grid">
+      <div class="draw-card wide">
+        <img src="assets/rob_g/view.png" alt="Three quarter view of the sauna with changing room, entrance on the left">
+        <div class="cap">Three quarter view</div>
+      </div>
+      <div class="draw-card wide">
+        <img src="assets/rob_g/plan.png" alt="Floor plan of the sauna with changing room and entrance on the left">
+        <div class="cap">Floor plan, entrance on the left</div>
+      </div>
+      <div class="draw-card">
+        <img src="assets/rob_g/front.png" alt="Front elevation, entrance door on the left of the glass front">
+        <div class="cap">Front elevation</div>
+      </div>
+      <div class="draw-card">
+        <img src="assets/rob_g/side.png" alt="Side elevation of the changing room end">
+        <div class="cap">Side elevation, changing room end</div>
+      </div>
+    </div>
+    <p class="note-line">These are concept sketches. The final design is confirmed after your deposit. Bench depths, door positions and the heater position are indicative.</p>
+  </div>
+</section>
+
+<section class="tint" style="padding-top:0;">
+  <div class="wrap">
+    <div class="kicker">The specification</div>
+    <h2>What is <span>included</span></h2>
+    <p class="lede">A full insulated build, with the changing room at one end and the sauna room behind the glass front.</p>
+    <div class="card-grid" style="margin-top:26px;">
+      <div class="fcard feature"><div class="disc">&#128293;</div><div><div class="t">Log fired Harvia heater</div><div class="s">Wood burning, with the chimney included and the flue taken through the roof</div></div></div>
+      <div class="fcard"><div class="disc">&#128682;</div><div><div class="t">Changing room and entrance on the left</div><div class="s">As you look at the glass front. You step in through the first door, then through a glass door into the sauna</div></div></div>
+      <div class="fcard"><div class="disc">&#129717;</div><div><div class="t">Insulated wall panels</div><div class="s">Thermowood</div></div></div>
+      <div class="fcard"><div class="disc">&#129681;</div><div><div class="t">Straight benches</div><div class="s">Thermo-aspen, two tier, with back rest</div></div></div>
+      <div class="fcard"><div class="disc">&#129695;</div><div><div class="t">Double glazed tempered glass window</div><div class="s">1940mm by 1940mm</div></div></div>
+      <div class="fcard"><div class="disc">&#128682;</div><div><div class="t">Two tempered glass doors</div><div class="s">Thermowood handles</div></div></div>
+      <div class="fcard"><div class="disc">&#127968;</div><div><div class="t">Insulated roof panels</div><div class="s">Covered with bituminous roofing membranes</div></div></div>
+      <div class="fcard"><div class="disc">&#128208;</div><div><div class="t">Sheet metal trim</div></div></div>
+      <div class="fcard"><div class="disc">&#128161;</div><div><div class="t">Solar lighting system</div><div class="s">Rooftop solar panel, battery, and wiring for internal and external lights</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">On paper</div>
+    <h2>How it is <span>built</span></h2>
+    <p class="lede">This is a full insulated build up, not a clad frame. The size and the layers are set out here.</p>
+    <div class="forest-box">
+      <div class="size-box">
+        <div class="sb-cell">
+          <div class="plab">Overall footprint</div>
+          <div class="big">3.4m wide by 2.3m deep</div>
+          <div class="psub">3434mm by 2340mm overall. Overall height is to be confirmed at the design stage. Your base and access will be confirmed with you.</div>
+        </div>
+      </div>
+    </div>
+    <div class="build-grid">
+      <div class="build-card">
+        <div class="bt">Roof</div>
+        <ul>
+          <li>Self adhesive bitumen layer</li>
+          <li>Moisture resistant chipboard, 12mm</li>
+          <li>Timber battens, ventilation space, 18mm</li>
+          <li>Diffusion film</li>
+          <li>Pinewood frame, 45 by 95mm</li>
+          <li>Stone wool insulation, 100mm</li>
+          <li>Aluminium sauna paper</li>
+          <li>Inside thermowood panelling, 19mm</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <div class="bt">Wall</div>
+        <ul>
+          <li>Outside thermowood panelling, 32 by 142mm</li>
+          <li>Timber battens, ventilation space, 18mm</li>
+          <li>Diffusion film</li>
+          <li>Pinewood frame, 45 by 95mm</li>
+          <li>Stone wool insulation, 100mm</li>
+          <li>Aluminium sauna paper</li>
+          <li>Inside thermowood panelling, 19mm</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <div class="bt">Floor</div>
+        <ul>
+          <li>Pine floorboards from inside, 28mm</li>
+          <li>Vapour barrier film</li>
+          <li>Pinewood frame, 45 by 120mm</li>
+          <li>Stone wool insulation, 100mm</li>
+          <li>Diffusion film</li>
+          <li>Moisture resistant chipboard, 12mm</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" style="padding-top:0;">
+  <div class="wrap">
+    <div class="kicker">In your build</div>
+    <h2>The heater and the <span>lighting</span></h2>
+    <p class="lede">A log fired Harvia heater, with the chimney included, and a solar lighting system in place of mains lighting.</p>
+    <div class="studio-grid">
+      <div class="studio-card">
+        <div class="ph"><img src="assets/rob_g/front.png" alt="Front elevation showing the log fired heater and flue"></div>
+        <div class="body">
+          <div class="st">Your heater</div>
+          <div class="ss">A log fired Harvia heater, wood burning, with the chimney included and the flue taken through the roof.</div>
+        </div>
+        <div class="cap">The heater</div>
+      </div>
+      <div class="studio-card">
+        <div class="ph"><img src="assets/rob_g/plan.png" alt="Floor plan showing solar lighting in the sauna and changing room"></div>
+        <div class="body">
+          <div class="st">Your lighting</div>
+          <div class="ss">A rooftop solar panel, battery, and wiring for internal and external lights.</div>
+        </div>
+        <div class="cap">Solar lighting</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="estimate" style="padding-top:0;">
+  <div class="wrap">
+    <div class="kicker">The estimate</div>
+    <h2>Your <span>build</span></h2>
+    <p class="lede">The sauna price, with the log fired heater and solar lighting listed as extras. Delivery and the on site build are added once access is confirmed.</p>
+    <div class="est-grid">
+      <div class="est-panel">
+        <div class="plab">Your estimate</div>
+        <div class="ptitle">Sauna with changing room</div>
+        <div class="est-line">
+          <div class="el-t">Sauna with changing room, 3.4m by 2.3m</div>
+          <div class="el-p">&pound;14,500 + VAT</div>
+        </div>
+        <div class="est-line">
+          <div class="el-t">Log fired heater with chimney</div>
+          <div class="el-p">&pound;1,250 + VAT</div>
+        </div>
+        <div class="est-line">
+          <div class="el-t">Solar lighting system</div>
+          <div class="el-p">&pound;1,995 + VAT</div>
+        </div>
+        <div class="est-line">
+          <div class="el-t">Delivery and on site build to add, priced once access is confirmed</div>
+          <div class="el-p">To add</div>
+        </div>
+        <div class="est-total">
+          <div class="plab">Total</div>
+          <div class="big">&pound;17,745 + VAT</div>
+        </div>
+        <div class="est-footnote">This total is the sauna, the heater and the solar lighting. Delivery and the on site build sit on top of this figure.</div>
+      </div>
+    </div>
+    <div class="ref-box">
+      <div class="ref-lab">Reference</div>
+      <div class="ref">Rob G &nbsp;&middot;&nbsp; Sauna with changing room</div>
+    </div>
+    <div class="dep-card">
+      <div class="disc">&#129309;</div>
+      <div>
+        <div class="t">Secure your build spot</div>
+        A &pound;500 deposit secures your place in the build queue. It comes off the final balance.
+      </div>
+    </div>
+    <div class="pill-row"><a class="pill" href="https://www.barrelsaunauk.com/secure-your-build" target="_blank" rel="noopener">Secure your build</a></div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="kicker">From here</div>
+    <h2>What happens <span>next</span></h2>
+    <p class="lede">The first step is a &pound;500 deposit to secure your place in the build queue. Once that is in, we will finalise the design with you.</p>
+    <div class="journey">
+      <div class="st">Your journey</div>
+      <div class="row">
+        <div class="cell on"><div class="disc">&#129309;</div><div class="cl">Deposit &#10022;</div></div>
+        <div class="cell"><div class="disc">&#128221;</div><div class="cl">Design confirmed</div></div>
+        <div class="cell"><div class="disc">&#128296;</div><div class="cl">In build</div></div>
+        <div class="cell"><div class="disc">&#127968;</div><div class="cl">Installed at yours</div></div>
+      </div>
+    </div>
+    <div class="step-grid">
+      <div class="fcard"><div class="disc">&#129309;</div><div><div class="t">Deposit</div><div class="s">A &pound;500 deposit secures your build spot.</div></div></div>
+      <div class="fcard"><div class="disc">&#128221;</div><div><div class="t">Design confirmed</div><div class="s">We lock in your full specification and issue your build invoice.</div></div></div>
+      <div class="fcard"><div class="disc">&#128296;</div><div><div class="t">Build queue</div><div class="s">Your build is scheduled into our Welsh workshop, and as it nears we get a date window lined up with you.</div></div></div>
+      <div class="fcard"><div class="disc">&#127968;</div><div><div class="t">Installed at yours</div><div class="s">We install at your home, once your base and access are confirmed.</div></div></div>
+    </div>
+    <p class="note-line">Any questions at all, just reply to this and we will come straight back to you.</p>
+  </div>
+</section>
+
+<div class="footer-box">
+  <img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a159cbca7ceea4e5718f77f.png" alt="Barrel Sauna UK">
+  <div class="signoff">Admin, Barrel Sauna UK</div>
+  <div class="dom">barrelsaunauk.com &nbsp;&middot;&nbsp; Handcrafted in Wales</div>
+</div>
+
+</body>
+</html>
